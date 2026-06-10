@@ -1,0 +1,26 @@
+* {
+    font-family: Roboto;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+}
+
+.header, .top-section {
+    background: #1F2937;
+}
+
+.header-logo {
+    width: 75px;
+}
+
+ul {
+color: #F9FAF8;
+list-style-type: none;
+display: flex;
+}

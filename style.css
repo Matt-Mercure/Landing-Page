@@ -74,7 +74,44 @@ li{
     color: #E5E7EB;
 }
 
+.top-middle-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-header-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin: 50px 0;
+}
+
+.card-list {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.card-pic {
+    border: 2px solid #3882F6;
+    height: 125px;
+    width: 125px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+    width: 125px;
+}
+
 p {
+    font-size: 12px;
     margin: 0;
     padding: 0;
 }
@@ -87,4 +124,5 @@ button {
     padding: 8px 25px;
     border-radius: 5px;
     margin-top: 10px;
+    cursor: pointer;
 }
